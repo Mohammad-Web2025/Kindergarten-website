@@ -464,7 +464,7 @@ body{
 }
 @media (max-width: 767px){
     body{
-        overflow-x: hidden;
+        /*overflow-x: hidden;*/
         box-sizing: border-box;
     }
     .ul-menu{
@@ -472,6 +472,7 @@ body{
     }
     #title-menu{
         display: none;
+        
     }
     #image-menu{
         display: none;
@@ -494,7 +495,7 @@ body{
         padding-right: 70px;
     }
     #title-main{
-        width: 90%;        
+        width: 90%;    
     }
     #info-main{
         width: 85%;
@@ -579,3 +580,14 @@ body{
         padding-right: 10px;
     }
 }
+
+
+html, body {
+    overflow-x: hidden !important;
+    width: 100% !important;
+  }
+  
+  * {
+    max-width: 100% !important;
+  }
+  
