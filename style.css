@@ -465,6 +465,7 @@ body{
 @media (max-width: 767px){
     body{
         overflow-x: hidden;
+        box-sizing: border-box;
     }
     .ul-menu{
         display: none;
