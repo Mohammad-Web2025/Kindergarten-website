@@ -579,15 +579,27 @@ body{
         width: 90%;
         padding-right: 10px;
     }
+    #button-main:hover{
+        width: 85%;
+    }
+    .cart-option:hover{
+        width: 90%;
+    }
+    .text-gallery:hover{
+        color: rgba(60, 166, 66, 1);
+        border-bottom: 1px solid rgba(60, 166, 66, 1);
+    }
+    .Articles-image:hover{
+        width: 90%;
+    }
 }
-
-
-html, body {
+html, body{
     overflow-x: hidden !important;
     width: 100% !important;
-  }
-  
-  * {
+} 
+* {
     max-width: 100% !important;
-  }
+}
   
+
+
