@@ -12,15 +12,24 @@
       <div class="menu-desktop">
         <h1 id="title-menu">مهد کودک ما</h1>
         <ul class="ul-menu">
-          <li>خانه</li>
-          <li>مقالات</li>
-          <li>درباره ما</li>
-          <li>خدمات ما</li>
-          <li>تماس با ما</li>
+          <li><a href="#home">خانه</a></li>
+          <li><a href="#weblog">مقالات</a></li>
+          <li><a href="#about">درباره ما</a></li>
+          <li><a href="#service">خدمات ما</a></li>
+          <li><a href="#call">تماس با ما</a></li>
         </ul>
         <img src="image/سرچ.png" alt="search-icon" / id="image-menu">
-        <div style="width: 25%; margin-left: auto; display: flex; flex-direction:column; align-items: center; justify-content: center;">
-          <button id="menu-tree" style=" width: 55%;">
+        <div
+          style="
+            width: 25%;
+            margin-left: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+          "
+        >
+          <button id="menu-tree" style="width: 55%">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               fill="none"
@@ -36,20 +45,59 @@
               />
             </svg>
           </button>
-          <div id="text-menu" style="display: none; text-align: right; color: white; font-weight: bold; font-size: 14px;  position: fixed; padding-top: 15px; top: 110px; padding-right: 10px; right: 40px; z-index: 999; background-color: rgba(60, 166, 66, 1); width: 35%; border-radius: 15px; display: none;">
-            <svg id="close" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" style="background-color: red; color:white; border-radius: 5px; width:30px;">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" / >
-            </svg>            
-            <p>خانه</p>
+          <div
+            id="text-menu"
+            style="
+              display: none;
+              text-align: right;
+              color: white;
+              font-weight: bold;
+              font-size: 14px;
+              position: fixed;
+              padding-top: 15px;
+              top: 110px;
+              padding-right: 10px;
+              right: 40px;
+              z-index: 999;
+              background-color: rgba(60, 166, 66, 1);
+              width: 35%;
+              border-radius: 15px;
+              display: none;
+            "
+          >
+            <svg
+              id="close"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6"
+              style="
+                background-color: red;
+                color: white;
+                border-radius: 5px;
+                width: 30px;
+              "
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18
+              6M6 6l12 12" / >
+            </svg>
+            <!--<p>خانه</p>
             <p>مقالات</p>
             <p>درباره ما</p>
             <p>خدمات ما</p>
-            <p>تماس با ما</p>
+            <p>تماس با ما</p>-->
+            <li><a href="#home" class="link">خانه</a></li>
+            <li><a href="#weblog" class="link">مقالات</a></li>
+            <li><a href="#about" class="link">درباره ما</a></li>
+            <li><a href="#service" class="link">خدمات ما</a></li>
+            <li><a href="#call" class="link">تماس با ما</a></li>
           </div>
         </div>
       </div>
       <!--صفحه اصلی -->
-      <div class="Main-page">
+      <div class="Main-page" id="home">
         <div class="Main-page-image">
           <img src="image/flying kids 1.png" alt="flying-kids-image" /
           style="width: 80%; ">
@@ -65,7 +113,7 @@
       </div>
     </div>
     <!--ویژگی های مهد کودک-->
-    <div class="options-web">
+    <div class="options-web" id="service">
       <div class="option-top-web">
         <p id="option-top">برای پیشرفت دلبند شما</p>
         <h2 id="info-option">چه برنامه‌هایی رو داریم</h2>
@@ -172,7 +220,7 @@
         <p id="title-Article">آخرین نوشته‌ها</p>
         <h3 id="text-Article">مطالب خواندنی وبلاگ</h3>
       </div>
-      <div class="Article-bottom">
+      <div class="Article-bottom" id="weblog">
         <div class="Articles">
           <img
             src="image/Rectangle 20.png"
@@ -225,13 +273,13 @@
     />
     <!--فوتر-->
     <div class="footer">
-      <div class="Ways-of-communication">
+      <div class="Ways-of-communication" id="call">
         <h1 id="title-Ways">تماس با ما</h1>
         <div class="social-media">
           <img
             src="image/ri_instagram-fill.png"
             alt="instagram-image"
-            style="width: 24px; height: 24px; padding-left: 10px;"
+            style="width: 24px; height: 24px; padding-left: 10px"
           />
           <p>@Kindergarten</p>
         </div>
@@ -248,11 +296,11 @@
             src="image/eva_pin-fill.png"
             alt="maps-image"
             style="width: 24px; height: 24px; padding-left: 10px"
-          />          
+          />
           <p>تهران، دروس، خیابان رشت، کوچه گل‌بو، پلاک 16</p>
         </div>
       </div>
-      <div class="info-maps">
+      <div class="info-maps" id="about">
         <h1 id="title-maps">درباره مهد ما</h1>
         <p id="text-maps">
           مهد کودک ما یک محیط آموزشی پویا و مهربان برای کودکان فراهم می‌کند. ما
